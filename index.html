@@ -12,7 +12,6 @@
 </head>
 <body>
 
-<!-- header -->
 <header class="page-header" id="home">
     <nav class="navbar navbar-expand-lg navbar-dark page-header__nav">
         <div class="container">
@@ -66,7 +65,6 @@
     </div>
 </header>
 
-<!-- about -->
 <section class="about" id="about">
     <div class="container">
         <div class="about__row">
@@ -85,6 +83,251 @@
         </div>
     </div>
 </section>
+
+<section class="team" id="team">
+    <div class="container">
+        <div class="team__row">
+            <div class="team__media">
+                <div class="team__pic">
+                    <img src="images/chef.jpg" alt="" style="width: 100%">
+                    <span class="team__frame"></span>
+                </div>
+            </div>
+            <div class="team__text">
+                <h2>Our Team</h2>
+                <div class="line"></div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis at velit maximus, molestie est a, tempor magna.</p>
+                <p>Integer ullamcorper neque eu purus euismod, ac faucibus mauris posuere. Morbi non ultrices ligula. Sed dictum, enim sed ullamcorper feugiat.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <div class="container">
+        <div class="booking__row">
+            <div class="booking__text">
+                <h2>Book a Table</h2>
+                <div class="line"></div>
+                <form class="booking__form" id="bookingForm">
+                    <div class="row">
+                        <div class="col-sm-6 booking__field"><input class="booking__input" type="text" placeholder="Name" required></div>
+                        <div class="col-sm-6 booking__field"><input class="booking__input" type="email" placeholder="Email" required></div>
+                        <div class="col-sm-6 booking__field"><input class="booking__input" type="tel" placeholder="Phone"></div>
+                        <div class="col-sm-6 booking__field"><input class="booking__input" type="number" placeholder="People" min="1"></div>
+                        <div class="col-sm-6 booking__field"><input class="booking__input" type="date"></div>
+                        <div class="col-sm-6 booking__field"><input class="booking__input" type="time"></div>
+                    </div>
+                    <button type="submit" class="btn btn--gold booking__btn">Book Now</button>
+                </form>
+            </div>
+            <div class="booking__media">
+                <div class="booking__pic">
+                    <img src="images/booking.jpg" alt="" style="width: 100%">
+                    <span class="booking__frame"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="specialties" id="specialties">
+    <div class="container">
+        <div class="specialties__row">
+            <div class="specialties__media">
+                <div class="specialties__pic">
+                    <img src="images/specialties.jpg" alt="" style="width: 100%">
+                    <span class="specialties__frame"></span>
+                </div>
+            </div>
+            <div class="specialties__text">
+                <h2>Specialties</h2>
+                <div class="line"></div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis at velit maximus, molestie est a, tempor magna.</p>
+                <p>Integer ullamcorper neque eu purus euismod, ac faucibus mauris posuere. Morbi non ultrices ligula.</p>
+                <div class="dots">
+                    <span class="dots__dot dots__dot--active"></span>
+                    <span class="dots__dot"></span>
+                    <span class="dots__dot"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="menu" id="menu">
+    <div class="container">
+        <h2 class="menu__title">Delicious Menu</h2>
+        <div class="line"></div>
+        <p class="menu__sub">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae culpa eum nemo eius, dicta soluta.</p>
+
+        <div class="menu__tabs">
+            <button class="menu__tab" data-category="pizza">Pizza</button>
+            <button class="menu__tab" data-category="beer">Beer</button>
+            <button class="menu__tab" data-category="wine">Wine</button>
+            <button class="menu__tab" data-category="desert">Desert</button>
+            <button class="menu__tab" data-category="soupe">Soupe</button>
+            <button class="menu__tab" data-category="drinks">Drinks</button>
+            <button class="menu__tab" data-category="pasta">Pasta</button>
+        </div>
+
+        <div class="menu__grid">
+            <div class="menu__item" data-category="desert">
+                <div class="menu__row"><span class="menu__name">DESERT DESERT DESERT</span><span class="menu__dots"></span><span class="menu__price">48.99 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="wine">
+                <div class="menu__row"><span class="menu__name">WINE WINE WINE</span><span class="menu__dots"></span><span class="menu__price">39.55 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="beer">
+                <div class="menu__row"><span class="menu__name">BEER BEER BEER</span><span class="menu__dots"></span><span class="menu__price">41.39 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="drinks">
+                <div class="menu__row"><span class="menu__name">DRINKS DRINKS DRINKS</span><span class="menu__dots"></span><span class="menu__price">47.89 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="soupe">
+                <div class="menu__row"><span class="menu__name">SOUPE SOUPE SOUPE</span><span class="menu__dots"></span><span class="menu__price">55.00 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="pasta">
+                <div class="menu__row"><span class="menu__name">PASTA PASTA PASTA</span><span class="menu__dots"></span><span class="menu__price">49.55 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="desert">
+                <div class="menu__row"><span class="menu__name">DESERT DESERT DESERT</span><span class="menu__dots"></span><span class="menu__price">48.99 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="wine">
+                <div class="menu__row"><span class="menu__name">WINE WINE WINE</span><span class="menu__dots"></span><span class="menu__price">39.55 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="beer">
+                <div class="menu__row"><span class="menu__name">BEER BEER BEER</span><span class="menu__dots"></span><span class="menu__price">41.39 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="drinks">
+                <div class="menu__row"><span class="menu__name">DRINKS DRINKS DRINKS</span><span class="menu__dots"></span><span class="menu__price">47.89 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="soupe">
+                <div class="menu__row"><span class="menu__name">SOUPE SOUPE SOUPE</span><span class="menu__dots"></span><span class="menu__price">55.00 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="pasta">
+                <div class="menu__row"><span class="menu__name">PASTA PASTA PASTA</span><span class="menu__dots"></span><span class="menu__price">49.55 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="desert">
+                <div class="menu__row"><span class="menu__name">DESERT DESERT DESERT</span><span class="menu__dots"></span><span class="menu__price">48.99 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="wine">
+                <div class="menu__row"><span class="menu__name">WINE WINE WINE</span><span class="menu__dots"></span><span class="menu__price">39.55 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="beer">
+                <div class="menu__row"><span class="menu__name">BEER BEER BEER</span><span class="menu__dots"></span><span class="menu__price">41.39 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="drinks">
+                <div class="menu__row"><span class="menu__name">DRINKS DRINKS DRINKS</span><span class="menu__dots"></span><span class="menu__price">47.89 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="soupe">
+                <div class="menu__row"><span class="menu__name">SOUPE SOUPE SOUPE</span><span class="menu__dots"></span><span class="menu__price">55.00 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="pasta">
+                <div class="menu__row"><span class="menu__name">PASTA PASTA PASTA</span><span class="menu__dots"></span><span class="menu__price">49.55 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="desert">
+                <div class="menu__row"><span class="menu__name">DESERT DESERT DESERT</span><span class="menu__dots"></span><span class="menu__price">48.99 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="wine">
+                <div class="menu__row"><span class="menu__name">WINE WINE WINE</span><span class="menu__dots"></span><span class="menu__price">39.55 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="beer">
+                <div class="menu__row"><span class="menu__name">BEER BEER BEER</span><span class="menu__dots"></span><span class="menu__price">41.39 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="pizza">
+                <div class="menu__row"><span class="menu__name">PIZZA PIZZA PIZZA</span><span class="menu__dots"></span><span class="menu__price">50.00 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="pizza">
+                <div class="menu__row"><span class="menu__name">PIZZA PIZZA PIZZA</span><span class="menu__dots"></span><span class="menu__price">50.00 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="pizza">
+                <div class="menu__row"><span class="menu__name">PIZZA PIZZA PIZZA</span><span class="menu__dots"></span><span class="menu__price">50.00 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+            <div class="menu__item" data-category="pizza">
+                <div class="menu__row"><span class="menu__name">PIZZA PIZZA PIZZA</span><span class="menu__dots"></span><span class="menu__price">50.00 USD</span></div>
+                <p class="menu__desc">Integer ullamcorper neque eu purus euismod</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="events" id="events">
+    <div class="container">
+        <h2 class="events__title">Private Events</h2>
+        <div class="line"></div>
+        <div class="events__grid">
+            <div class="events__card">
+                <div class="events__photo" style="background-image: url('images/weddings.jpg')"></div>
+                <div class="events__bar events__bar--top"><span>Weddings</span></div>
+                <span class="events__frame"></span>
+            </div>
+            <div class="events__card events__card--left">
+                <div class="events__photo" style="background-image: url('images/corporate.jpg')"></div>
+                <div class="events__bar events__bar--bottom"><span>Corporate Parties</span></div>
+                <span class="events__frame"></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+    <div class="gallery__item"><img src="images/gallery-1.png" alt=""></div>
+    <div class="gallery__item"><img src="images/gallery-2.png" alt=""></div>
+    <div class="gallery__item"><img src="images/gallery-3.png" alt=""></div>
+    <div class="gallery__item"><img src="images/gallery-4.png" alt=""></div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
+        <h2 class="contact__title">Contact</h2>
+        <div class="line"></div>
+        <p class="contact__sub">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis at velit maximus, molestie est a.</p>
+        <form class="contact__form" id="contactForm">
+            <div class="row">
+                <div class="col-md-4 contact__field"><input class="contact__input" type="text" placeholder="Name" required></div>
+                <div class="col-md-4 contact__field"><input class="contact__input" type="email" placeholder="Email" required></div>
+                <div class="col-md-4 contact__field"><input class="contact__input" type="tel" placeholder="Phone"></div>
+                <div class="col-12 contact__field"><textarea class="contact__input contact__input--area" placeholder="Message"></textarea></div>
+            </div>
+            <button type="submit" class="btn btn--gold contact__btn">Send Message</button>
+        </form>
+        <div class="contact__info">
+            <span><i class="fas fa-map-marker-alt"></i> 5th London Boulevard, U.K.</span>
+            <span><i class="fas fa-phone"></i> +40 729 131 637 / +40 726 458 782</span>
+            <span><i class="fas fa-envelope"></i> office@hungrypeople.com</span>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer__map"></div>
+    <div class="footer__bar">&copy; Copyright Hungry People 2019</div>
+</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
