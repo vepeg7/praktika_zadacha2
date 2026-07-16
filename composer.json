@@ -1,0 +1,10 @@
+{
+    "name": "student/hungry-people",
+    "description": "restoran praktika 2",
+    "autoload": {
+        "psr-4": { "App\\": "app/" }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
